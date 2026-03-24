@@ -1,9 +1,9 @@
-# 👋 ¡Hola! Soy Fabricio Castillo León
+#  ¡Hola! Soy Fabricio Castillo León
 ### ☁️ Administrador Multicloud  & DevOps
 
 ---
 
-## 🚀 Sobre mí
+##  Sobre mí
 
 Administrador Multicloud con experiencia en soporte de sistemas, gestión de identidades y administración de infraestructuras IT en entornos corporativos. Especializado en **Active Directory, Azure Entra ID, Microsoft 365, virtualización, backups y monitorización**. 
 
@@ -11,7 +11,7 @@ Refuerzo mis conocimientos mediante proyectos propios en **Azure y AWS**, con en
 
 ---
 
-## 🛠️ Stack Tecnológico & Herramientas
+##  Stack Tecnológico & Herramientas
 
 ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
 
@@ -22,7 +22,7 @@ Refuerzo mis conocimientos mediante proyectos propios en **Azure y AWS**, con en
 
 ---
 
-## 🎓 Formación y Certificaciones Destacadas
+##  Formación y Certificaciones Destacadas
 
 * ⚡ **Actualmente:** Máster en Ingeniería Multicloud y DevOps (Tajamar Tech).
 * 🛡️ **Microsoft:** Azure Security Engineer (**AZ-500**) | Azure Administrator (**AZ-104**).
@@ -31,7 +31,7 @@ Refuerzo mis conocimientos mediante proyectos propios en **Azure y AWS**, con en
 
 ---
 
-## 📈 Mi Actividad en GitHub
+##  Mi Actividad en GitHub
 
 Aquí desarrollo laboratorios de infraestructura como código, despliegues en la nube y soluciones de automatización para escenarios reales.
 
@@ -39,7 +39,7 @@ Aquí desarrollo laboratorios de infraestructura como código, despliegues en la
 
 ---
 
-## 📫 ¡Conectemos!
+##  ¡Conectemos!
 
 Si buscas a alguien apasionado por la nube, la seguridad y la cultura DevOps, hablemos:
 

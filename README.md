@@ -27,7 +27,7 @@ Refuerzo mis conocimientos mediante proyectos propios en **Azure y AWS**, con en
 * ⚡ **Actualmente:** Máster en Ingeniería Multicloud y DevOps (Tajamar Tech).
 * 🛡️ **Microsoft:** Azure Security Engineer (**AZ-500**) | Azure Administrator (**AZ-104**).
 * 🛡️ **AWS:** Certified Solutions Architect - Associate (SAA-C03)
-* 🛡️ **Google: ** Certificación Associate Cloud Engineer
+* 🛡️ **Google:** Certificación Associate Cloud Engineer
 * 🌐 **Cisco:** CyberOps Associate | CCNA.
 * 💾 **Veeam:** VMTSP.
 
